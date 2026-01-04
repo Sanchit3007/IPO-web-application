@@ -1,6 +1,6 @@
-# 🚀 IPO Dashboard Web Application
+# 🚀 IPO Dashboard & Portfolio Manager
 
-A full-stack web application designed to track **Initial Public Offerings (IPOs)**. This project allows users to view upcoming IPO details and provides an Admin interface to Create, Read, Update, and Delete (CRUD) IPO records.
+A full-stack web application built with the **MERN Stack** that allows users to track Initial Public Offerings (IPOs) and simulates the investment process. Users can view details, apply for IPOs (Buy), and manage their portfolio by withdrawing bids (Sell).
 
 ## 🛠️ Tech Stack
 * **Frontend:** React.js, CSS
@@ -8,12 +8,23 @@ A full-stack web application designed to track **Initial Public Offerings (IPOs)
 * **Database:** MongoDB
 * **HTTP Client:** Axios
 
-## ✨ Features
-* **View IPOs:** See a dashboard of Upcoming, Open, and Closed IPOs with color-coded status badges.
-* **Admin Panel:** Form to add new IPO details (Company Name, Price Band, Dates, Issue Size).
-* **Edit Functionality:** Update existing IPO details if mistakes are made.
-* **Delete Functionality:** Remove IPOs from the database with a safety confirmation pop-up.
-* **Real-time Updates:** The dashboard refreshes instantly after adding or modifying data.
+## ✨ Key Features
+
+### 1. 📊 IPO Dashboard (Public View)
+* View a list of **Upcoming**, **Open**, and **Closed** IPOs.
+* Color-coded status badges for quick identification.
+
+### 2. 👨‍💼 Admin Panel (CRUD Operations)
+* **Add IPOs:** Form to input Company Name, Price Band, Issue Size, and Dates.
+* **Edit IPOs:** Update details for any existing IPO.
+* **Delete IPOs:** Remove entries with a safety confirmation popup.
+
+### 3. 💼 Portfolio & Trading Simulation (New!)
+* **Apply (Buy):** Users can click "Apply Now" to place a bid.
+    * Includes a pop-up modal to enter **Lot Quantity** and **Bid Price**.
+    * Automatically calculates total investment amount.
+* **My Portfolio:** A dedicated section to view all active applications.
+* **Withdraw (Sell):** Users can cancel/withdraw their application from the portfolio table.
 
 ## 💻 How to Run Locally
 
